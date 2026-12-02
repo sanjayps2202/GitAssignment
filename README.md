@@ -44,3 +44,8 @@ This project is created to understand Git and GitHub and learn how version contr
 
 SANJAY P S
 
+
+\## Project Status
+
+Successfully created and uploaded my first GitHub repository.
+
