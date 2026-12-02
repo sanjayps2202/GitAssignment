@@ -8,11 +8,15 @@ Welcome to my first Git and GitHub project!
 
 \## About This Project
 
+
+
 This project is created to understand Git and GitHub and learn how version control works.
 
 
 
 \## What I Learned
+
+
 
 \- Installation and configuration of Git
 
@@ -32,6 +36,8 @@ This project is created to understand Git and GitHub and learn how version contr
 
 \## Tools Used
 
+
+
 \- Git
 
 \- GitHub
@@ -42,7 +48,10 @@ This project is created to understand Git and GitHub and learn how version contr
 
 \## Author
 
-SANJAY P S
+
+
+PRITHIUVAN B
+
 
 
 \## Project Status
