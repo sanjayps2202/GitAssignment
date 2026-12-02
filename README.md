@@ -50,7 +50,7 @@ This project is created to understand Git and GitHub and learn how version contr
 
 
 
-PRITHIUVAN B
+SANJAY PS
 
 
 
