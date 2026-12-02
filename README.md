@@ -1,20 +1,46 @@
+\# Git Assignment
+
+
+
+Welcome to my first Git and GitHub project!
+
+
+
+\## About This Project
+
+This project is created to understand Git and GitHub and learn how version control works.
+
+
+
 \## What I Learned
-
-
 
 \- Installation and configuration of Git
 
 \- Creating and initializing local repositories
 
-\- Understanding and executing basic Git commands
+\- Understanding basic Git commands
 
-\- Tracking and managing changes in project files
+\- Tracking and managing changes
 
 \- Staging and committing changes
 
 \- Connecting local repositories with GitHub
 
-\- Uploading and updating project files using Git push
+\- Uploading and updating files using Git
 
 
+
+\## Tools Used
+
+\- Git
+
+\- GitHub
+
+\- Visual Studio Code
+
+
+
+\## Author
+
+SANJAY P S
 
